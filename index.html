@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rose Day 🌹</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .card {
+        background: white;
+        padding: 30px 40px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        max-width: 350px;
+    }
+
+    .rose {
+        font-size: 60px;
+        animation: float 2s infinite ease-in-out;
+    }
+
+    @keyframes float {
+        0%,100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+
+    h1 {
+        color: #e11d48;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 18px;
+        color: #444;
+    }
+
+    button {
+        margin: 10px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 25px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .yes {
+        background: #e11d48;
+        color: white;
+    }
+
+    .yes:hover {
+        background: #be123c;
+        transform: scale(1.05);
+    }
+
+    .no {
+        background: #f1f5f9;
+        color: #333;
+    }
+
+    .no:hover {
+        background: #e2e8f0;
+    }
+
+    #message {
+        margin-top: 15px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #16a34a;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="rose">🌹</div>
+    <h1>Happy Rose Day, Beulah</h1>
+    <p>Will you accept my rose?</p>
+
+    <button class="yes" onclick="acceptRose()">Yes 💖</button>
+    <button class="no" onclick="rejectRose()">No 🙈</button>
+
+    <div id="message"></div>
+</div>
+
+<script>
+    function acceptRose() {
+        document.getElementById("message").innerHTML =
+            "Yay! 🌹 This rose is just for you!";
+    }
+
+    function rejectRose() {
+        document.getElementById("message").innerHTML =
+            "It’s okay 😊 Have a lovely Rose Day!";
+    }
+</script>
+
+</body>
+</html>
